@@ -42,6 +42,8 @@ O site tem de abrir diretamente do disco, com duplo clique num `index.html`. Por
 - Para uma secção de outra página: `../services/index.html#howWeWork`
 - Para uma imagem: `../assets/img/nome.webp` (ou `assets/img/nome.webp` a partir da homepage)
 
+Exceção: o `404.html` usa caminhos a começar por `/` (`/assets/site.css`, `/services/index.html`). O GitHub Pages mostra-o em qualquer URL que não exista, incluindo subpastas, onde os caminhos relativos deixariam a página sem estilos. O cabeçalho e o rodapé continuam iguais aos das outras páginas, só muda o prefixo dos caminhos.
+
 Os únicos URLs absolutos são os externos (`https://...`), o `rel="canonical"` e as meta tags Open Graph, que têm de apontar para `https://bool.pt/...`.
 
 ### JavaScript
@@ -68,6 +70,15 @@ Cada artigo da área Insights é uma página própria em `blog/<slug>/index.html
 A capa de cada artigo é única: não repetir uma imagem já usada noutra página do site.
 
 A secção `newsUpdates` de `blog/index.html` junta notícias da Bool, eventos e comunidade a partir dos posts do LinkedIn: um `<li>` por post, do mais recente para o mais antigo, com `data-f0` igual a `Event`, `Community` ou `Bool News` (é o que os filtros usam). A imagem do post é copiada para `assets/img/news/`; nunca usar o link `media.licdn.com`, que expira.
+
+### Página de training OutSystems (temporária, marca Code for All_)
+
+`outsystems-courses/index.html` é, por agora, uma cópia estática de https://blog.codeforall.com/en/outsystems-courses com a identidade da Code for All_, mais uma faixa no topo a dizer que a Bool faz parte do grupo. O rebrand desta área para a Bool fica para depois. Enquanto isso:
+
+- tudo o que a página usa (CSS, scripts, imagens, fontes) está em `outsystems-courses/cfa/`; não usa `assets/site.css`, `assets/app.css` nem `assets/app.js`, e não tem o cabeçalho nem o rodapé das outras páginas, por isso fica fora da regra das cópias idênticas;
+- os botões "Contact Us" apontam para `../contacts/index.html`;
+- a fonte dos títulos (Vox) vem do Adobe Fonts (`use.typekit.net`), a única dependência externa; sem internet os títulos aparecem noutra fonte;
+- a versão com a marca Bool, feita antes, está no histórico do git: `git show 5463159:outsystems-courses/index.html`. As imagens dela continuam em `assets/img/` (`trainer-*.webp`, `outsystems-gold-partner.png`, `outsystems-partner-of-the-year-2021.png`).
 
 ### Consentimento de cookies
 
