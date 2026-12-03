@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1210 770" width="1210" height="770" role="img" aria-label="A request goes from the business to the product engineer. Inside one record, the product engineer hands the approved scope to the agentic engineer, who approves the agent's plan. The agents send a pull request, which the agentic engineer reviews and merges into the build. The product engineer runs functional tests on what is delivered, and the build goes back to the business in a weekly demo. Four governance rules run under every step." font-family="Gudea, 'Helvetica Neue', Arial, sans-serif" fill="#000000">
+  <title>The iteration loop: two owners, one record</title>
+  <rect x="0" y="0" width="1210" height="770" fill="#FBFBFB"></rect>
+  <text x="24" y="44" font-family="Oxanium, 'Avenir Next', 'Segoe UI', sans-serif" font-weight="700" font-size="30">The iteration loop: two owners, one record</text>
+  <text x="24" y="72" font-size="15" fill="#555555">In production with a global customer-experience operator, now on its third project.</text>
+  <line x1="24" y1="90" x2="1190" y2="90" stroke="#E7453A" stroke-width="2"></line>
+
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="#000000"></path>
+          </marker>
+        </defs>
+        <rect fill="none" stroke="#000000" stroke-width="3" x="270" y="110" width="920" height="420" rx="6"></rect>
+        <text font-family="Oxanium, 'Avenir Next', 'Segoe UI', sans-serif" font-weight="700" font-size="18" x="294" y="148">One record</text>
+        <text font-size="13.5" x="294" y="170">Everything inside this frame sits here: specification, board, code, tests, documentation, pull requests.</text>
+        <line fill="none" stroke="#000000" stroke-width="1.75" x1="204" y1="250" x2="318" y2="250" marker-end="url(#arrow)"></line>
+        <line fill="none" stroke="#000000" stroke-width="1.75" x1="520" y1="250" x2="958" y2="250" marker-end="url(#arrow)"></line>
+        <line fill="none" stroke="#000000" stroke-width="1.75" x1="1060" y1="300" x2="1060" y2="398" marker-end="url(#arrow)"></line>
+        <line fill="none" stroke="#000000" stroke-width="1.75" x1="960" y1="450" x2="522" y2="450" marker-end="url(#arrow)"></line>
+        <path fill="none" stroke="#000000" stroke-width="1.75" d="M320,450 H114 V302" marker-end="url(#arrow)"></path>
+        <text font-size="13" fill="#555555" x="237" y="240" text-anchor="middle">request</text>
+        <text font-size="13" fill="#555555" x="192" y="440" text-anchor="middle">weekly demo</text>
+        <line fill="none" stroke="#000000" stroke-width="1.75" stroke-dasharray="5 5" x1="420" y1="300" x2="420" y2="394"></line>
+        <text font-family="Oxanium, 'Avenir Next', 'Segoe UI', sans-serif" font-weight="700" font-size="14" x="436" y="343">Functional tests</text>
+        <text font-size="12.5" fill="#555555" x="436" y="360">by the product engineer,</text>
+        <text font-size="12.5" fill="#555555" x="436" y="376">on what is delivered</text>
+        <rect fill="#FFFFFF" stroke="#000000" stroke-width="1.5" x="24" y="200" width="180" height="100" rx="4"></rect>
+        <text font-family="Oxanium, 'Avenir Next', 'Segoe UI', sans-serif" font-weight="700" font-size="18" x="114" y="256" text-anchor="middle">Business</text>
+        <rect fill="#000000" stroke="#000000" stroke-width="1.5" x="320" y="200" width="200" height="100" rx="4"></rect>
+        <text font-family="Oxanium, 'Avenir Next', 'Segoe UI', sans-serif" font-weight="700" font-size="18" fill="#FFFFFF" x="420" y="236" text-anchor="middle">Product engineer</text>
+        <text font-size="13.5" fill="#FFFFFF" x="420" y="260" text-anchor="middle">owns the problem: scope</text>
+        <text font-size="13.5" fill="#FFFFFF" x="420" y="278" text-anchor="middle">and acceptance criteria</text>
+        <rect fill="#000000" stroke="#000000" stroke-width="1.5" x="960" y="200" width="200" height="100" rx="4"></rect>
+        <text font-family="Oxanium, 'Avenir Next', 'Segoe UI', sans-serif" font-weight="700" font-size="18" fill="#FFFFFF" x="1060" y="236" text-anchor="middle">Agentic engineer</text>
+        <text font-size="13.5" fill="#FFFFFF" x="1060" y="260" text-anchor="middle">steers the agents,</text>
+        <text font-size="13.5" fill="#FFFFFF" x="1060" y="278" text-anchor="middle">owns every merge</text>
+        <rect fill="#FFFFFF" stroke="#000000" stroke-width="1.5" x="960" y="400" width="200" height="100" rx="4"></rect>
+        <text font-family="Oxanium, 'Avenir Next', 'Segoe UI', sans-serif" font-weight="700" font-size="18" x="1060" y="436" text-anchor="middle">Agents</text>
+        <text font-size="13.5" x="1060" y="460" text-anchor="middle">write code, tests</text>
+        <text font-size="13.5" x="1060" y="478" text-anchor="middle">and documentation</text>
+        <rect fill="#FFFFFF" stroke="#000000" stroke-width="1.5" x="320" y="400" width="200" height="100" rx="4"></rect>
+        <text font-family="Oxanium, 'Avenir Next', 'Segoe UI', sans-serif" font-weight="700" font-size="18" x="420" y="446" text-anchor="middle">The build</text>
+        <text font-size="13.5" x="420" y="470" text-anchor="middle">working software</text>
+        <circle fill="#000000" cx="420" cy="400" r="6"></circle>
+        <text font-size="13" fill="#555555" x="740" y="240" text-anchor="middle">approved scope</text>
+        <text font-size="13" fill="#555555" x="1046" y="354" text-anchor="end">approved plan</text>
+        <text font-size="13" fill="#555555" x="740" y="440" text-anchor="middle">pull request, reviewed and merged</text>
+        <rect fill="#EEEEEE" x="24" y="560" width="1166" height="140" rx="4"></rect>
+        <text font-family="Oxanium, 'Avenir Next', 'Segoe UI', sans-serif" font-weight="600" font-size="15" x="44" y="590">Governance: the rules every step runs under</text>
+        <rect fill="#FFFFFF" stroke="none" x="44" y="606" width="268" height="74" rx="4"></rect>
+        <text font-size="13.5" x="178" y="638" text-anchor="middle">Rules and standards,</text>
+        <text font-size="13.5" x="178" y="657" text-anchor="middle">kept in the repository</text>
+        <rect fill="#FFFFFF" stroke="none" x="330" y="606" width="268" height="74" rx="4"></rect>
+        <text font-size="13.5" x="464" y="638" text-anchor="middle">Agents kept with the code,</text>
+        <text font-size="13.5" x="464" y="657" text-anchor="middle">each with an owner</text>
+        <rect fill="#FFFFFF" stroke="none" x="616" y="606" width="268" height="74" rx="4"></rect>
+        <text font-size="13.5" x="750" y="638" text-anchor="middle">History is</text>
+        <text font-size="13.5" x="750" y="657" text-anchor="middle">the audit trail</text>
+        <rect fill="#FFFFFF" stroke="none" x="902" y="606" width="268" height="74" rx="4"></rect>
+        <text font-size="13.5" x="1036" y="638" text-anchor="middle">Limits on</text>
+        <text font-size="13.5" x="1036" y="657" text-anchor="middle">data and cost</text>
+
+        <text font-family="Oxanium, 'Avenir Next', 'Segoe UI', sans-serif" font-weight="700" font-size="19" x="607" y="742" text-anchor="middle">Agents produce, people decide.</text>
+</svg>
