@@ -19,7 +19,7 @@ assets/app.js           Todo o comportamento: cookies, menu, carrosséis, formul
 assets/img/             Imagens. Nomes em minúsculas com hífens
 assets/fonts/           Fontes WOFF2 do site
 docs/                   PDFs públicos
-og/default.png          Imagem de partilha nas redes sociais
+og/bool-share-1200x630.png  Imagem de partilha nas redes sociais (1200x630, logo da Bool). Ao trocar a imagem, mudar o nome do ficheiro: o LinkedIn guarda em cache a imagem pelo endereço
 favicon.svg, favicon.png, apple-touch-icon.png, robots.txt, sitemap.xml, CNAME
 ```
 
