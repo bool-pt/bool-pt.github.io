@@ -26,8 +26,88 @@
 <meta property="og:locale" content="en">
 <meta property="og:site_name" content="Bool">
 <meta name="twitter:card" content="summary_large_image">
+<!-- Structured data. The FAQPage questions and answers must match the visible FAQ section word for word.
+     Organization data matches the block on the homepage. -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Service","name":"AI Engineering","serviceType":"AI agents and AI application development","description":"Bool designs, builds and governs AI agents and AI applications that work in production. Senior teams, governance by design. Claude Partner Network.","url":"https://bool.pt/ai-engineering/","areaServed":"Europe","provider":{"@type":"Organization","@id":"https://bool.pt/#organization","name":"Bool","url":"https://bool.pt"}}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bool.pt/#organization",
+      "name": "Bool",
+      "url": "https://bool.pt",
+      "logo": "https://bool.pt/apple-touch-icon.png",
+      "foundingDate": "2013",
+      "parentOrganization": { "@type": "Organization", "name": "Code for All_", "url": "https://codeforall.com/" },
+      "address": { "@type": "PostalAddress", "streetAddress": "R. do Centro Cultural 27A", "postalCode": "1700-106", "addressLocality": "Lisboa", "addressCountry": "PT" },
+      "contactPoint": { "@type": "ContactPoint", "email": "info@bool.pt", "contactType": "customer service" },
+      "sameAs": [
+        "https://www.linkedin.com/company/bool",
+        "https://github.com/bool-pt",
+        "https://x.com/wearebool",
+        "https://instagram.com/wearebool",
+        "https://www.facebook.com/BoolPT/",
+        "https://youtube.com/@bool-pt"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bool.pt/ai-engineering/#webpage",
+      "url": "https://bool.pt/ai-engineering/",
+      "name": "AI Engineering | AI agents and applications in production | Bool",
+      "isPartOf": { "@id": "https://bool.pt/#website" },
+      "about": { "@id": "https://bool.pt/ai-engineering/#service" },
+      "breadcrumb": { "@id": "https://bool.pt/ai-engineering/#breadcrumb" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bool.pt/ai-engineering/#service",
+      "name": "AI Engineering",
+      "serviceType": "AI agents and AI application development",
+      "provider": { "@id": "https://bool.pt/#organization" },
+      "areaServed": ["Portugal", "Europe"],
+      "url": "https://bool.pt/ai-engineering/",
+      "description": "Bool designs, builds and governs AI agents and AI applications that work in production. Senior teams, governance by design. Claude Partner Network."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://bool.pt/ai-engineering/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bool.pt/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://bool.pt/services/" },
+        { "@type": "ListItem", "position": 3, "name": "AI Engineering", "item": "https://bool.pt/ai-engineering/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bool.pt/ai-engineering/#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is Bool a certified Claude partner?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Bool is Certified in the Claude Partner Network, Anthropic\u0027s programme for firms that put Claude into production for customers. Our people hold Claude certifications, and we deliver Claude-based agents and applications for clients from Portugal." } },
+        { "@type": "Question", "name": "What is AI-Augmented Development?",
+          "acceptedAnswer": { "@type": "Answer", "text": "AI-Augmented Development is how Bool delivers software: small senior teams working with AI agents that write code, tests and documentation, while an engineer designs the work and approves every change. The result is software in production in weeks, with the governance an enterprise needs." } },
+        { "@type": "Question", "name": "Can Bool build AI agents on OutSystems, Mendix and other low-code platforms?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Bool is an OutSystems Gold Partner and a Mendix Official Partner. We build AI agents that work inside the low-code platforms you already run, through MCP and registered tools, and we modernise legacy and low-code applications with agents, with a person reviewing every change." } },
+        { "@type": "Question", "name": "Do you work with enterprises outside Portugal?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. We deliver from Portugal for clients across Europe and beyond, in their time zone and in English by default. Our AI work includes a certified fiscal integration for retail stores in Italy and an AI framework for a European food retailer." } },
+        { "@type": "Question", "name": "How do you handle the EU AI Act and data protection?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Governance is in place from day one: a register of AI use cases by risk, approved tools, an audit trail for every AI call, no production personal data in prompts, and models on your infrastructure when data must stay inside. A person approves every change and every release." } },
+        { "@type": "Question", "name": "How fast can we see results?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It starts with a 30-minute call. Our AI Diagnostic takes two weeks and ends with a written plan and the first project sized. In one delivered case, a certified fiscal integration went from accepted proposal to working integration in 11 days, against our own 6-week estimate without AI, with zero defects in production." } },
+        { "@type": "Question", "name": "Who will we work with?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A Product Engineer who runs discovery with your people, writes the spec and owns the backlog and the weekly demo. Agentic Engineers who build with AI agents and own every merge. Specialised agents handle specs, code, tests, reviews and documentation. You always talk to people." } },
+        { "@type": "Question", "name": "Which models do you use?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The right one per task: Claude, OpenAI-compatible models or local open models. You can choose. An AI gateway lets us change models without touching your applications. Bool is Certified in the Claude Partner Network." } },
+        { "@type": "Question", "name": "Who owns the code, and what happens after go-live?",
+          "acceptedAnswer": { "@type": "Answer", "text": "You do, on acceptance. After go-live we keep it running, in hours packages or with a dedicated squad." } },
+        { "@type": "Question", "name": "Which sectors have you worked in?",
+          "acceptedAnswer": { "@type": "Answer", "text": "We have AI work delivered or in delivery in retail, customer experience, education, accounting, public sector, insurance, construction, postal and logistics." } }
+      ]
+    }
+  ]
+}
 </script>
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/app.css">
@@ -567,6 +647,12 @@ details.scope[open] summary::after{transform:rotate(45deg)}
 .hero-back:hover{color:#fff}
 /* Stats band: numbers aligned at the top, so a two-line label ("Certifications across platforms") does not lift its number */
 .stat{justify-content:flex-start}
+/* Claude Partner Network as text in the hero (first screen), above the badge */
+.hero-cpn{margin:28px 0 0;font-size:15px;font-weight:600}
+.hero-cpn a{color:rgba(255,255,255,.85);text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.35);transition:color .14s}
+.hero-cpn a:hover{color:#fff}
+.hero-cpn + .partner-badge{margin-top:20px}
+#claude-partner{scroll-margin-top:110px}
 </style>
 <script src="../assets/app.js" defer></script>
 </head>
@@ -708,6 +794,8 @@ details.scope[open] summary::after{transform:rotate(45deg)}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-ghost-light" href="#stories">See our work</a>
       </div>
+      <!-- Text line (not only the badge image), so "Claude Partner Network" is in the HTML of the first screen -->
+      <p class="hero-cpn"><a href="#claude-partner">Bool is Certified in the Claude Partner Network.</a></p>
       <!-- Badge oficial Claude Partner Network (Certified, Services Track), do Partner Announcement Kit de 1/10/2026.
            Regras do kit: usar a frase aprovada "Bool is Certified in the Claude Partner Network.", não dizer "Anthropic partner"
            nem outro nível (Select, Preferred, Global Premier), não afirmar ranking ("the only", "top"). -->
@@ -858,7 +946,7 @@ details.scope[open] summary::after{transform:rotate(45deg)}
       <p>Our first AI work dates from 2023, and our AI products have been in client hands since 2024. Every story on this page comes from delivered or ongoing work.</p>
     </div>
     <!-- Texto do Partner Announcement Kit (frase aprovada + boilerplate oficial do programa) -->
-    <div class="cpn reveal">
+    <div class="cpn reveal" id="claude-partner">
       <img src="../assets/img/claude-partner-certified-vertical.svg" alt="Certified Services Partner, Claude Partner Network" width="150" height="300" loading="lazy">
       <div>
         <small>Claude Partner Network</small>
@@ -1223,7 +1311,8 @@ details.scope[open] summary::after{transform:rotate(45deg)}
     <div class="reveal">
       <div class="chapter"><b>07</b><i></i>Contact</div>
       <h2 id="contact-title">Start with one conversation.</h2>
-      <p class="intro">Thirty minutes to agree which door fits: an AI Diagnostic, a code audit, team training, or a first agent built on your real process. No commitment, and no forty page proposal.</p>
+      <p class="intro">Thirty minutes to agree which door fits: an AI Diagnostic, a code audit, team training, or a first agent built on your real process. No commitment, and no forty page proposal. We reply within one working day.</p>
+      <!-- Moved here from the FAQ. A CONFIRMAR com vendas (nota do Tiago): resposta em 1 dia util. -->
       <div class="find">
         <h3>To find us</h3>
         <p>Office Lisboa<br>R. do Centro Cultural 27A<br>1700-106 Lisboa<br><a href="mailto:sales@bool.pt">sales@bool.pt</a></p>
@@ -1284,9 +1373,33 @@ details.scope[open] summary::after{transform:rotate(45deg)}
       <h2 id="faq-title" class="faq-title">Questions we hear <em>before the first call.</em></h2>
     </div>
     <div class="faq reveal">
+      <!-- Discovery questions first (AI Visibility Check, Dec 2026). The questions and answers must stay identical
+           to the FAQPage block in the JSON-LD in <head>. -->
+      <!-- TODO CONFIRMAR: data de adesao a Claude Partner Network, para acrescentar "since <mes> 2026", e URL do perfil
+           publico da Bool no diretorio (partnerhub.claude.com). Ate la, a ligacao vai para claude.com/partners. -->
       <details>
-        <summary>How do we start?</summary>
-        <p>A 30-minute call, then an AI Diagnostic or a code audit with a fixed scope and a written outcome.</p>
+        <summary>Is Bool a certified Claude partner?</summary>
+        <p>Yes. Bool is <a href="https://claude.com/partners" target="_blank" rel="noopener">Certified in the Claude Partner Network</a>, Anthropic's programme for firms that put Claude into production for customers. Our people hold Claude certifications, and we deliver Claude-based agents and applications for clients from Portugal.</p>
+      </details>
+      <details>
+        <summary>What is AI-Augmented Development?</summary>
+        <p>AI-Augmented Development is how Bool delivers software: small senior teams working with AI agents that write code, tests and documentation, while an engineer designs the work and approves every change. The result is software in production in weeks, with the governance an enterprise needs.</p>
+      </details>
+      <details>
+        <summary>Can Bool build AI agents on OutSystems, Mendix and other low-code platforms?</summary>
+        <p>Yes. Bool is an <a href="../outsystems/index.html">OutSystems Gold Partner</a> and a <a href="../mendix/index.html">Mendix Official Partner</a>. We build AI agents that work inside the low-code platforms you already run, through MCP and registered tools, and we modernise legacy and low-code applications with agents, with a person reviewing every change.</p>
+      </details>
+      <details>
+        <summary>Do you work with enterprises outside Portugal?</summary>
+        <p>Yes. We deliver from Portugal for clients across Europe and beyond, in their time zone and in English by default. Our AI work includes a certified fiscal integration for retail stores in Italy and an AI framework for a European food retailer.</p>
+      </details>
+      <details>
+        <summary>How do you handle the EU AI Act and data protection?</summary>
+        <p>Governance is in place from day one: a register of AI use cases by risk, approved tools, an audit trail for every AI call, no production personal data in prompts, and models on your infrastructure when data must stay inside. A person approves every change and every release.</p>
+      </details>
+      <details>
+        <summary>How fast can we see results?</summary>
+        <p>It starts with a 30-minute call. Our AI Diagnostic takes two weeks and ends with a written plan and the first project sized. In one delivered case, a certified fiscal integration went from accepted proposal to working integration in 11 days, against our own 6-week estimate without AI, with zero defects in production.</p>
       </details>
       <details>
         <summary>Who will we work with?</summary>
@@ -1294,35 +1407,15 @@ details.scope[open] summary::after{transform:rotate(45deg)}
       </details>
       <details>
         <summary>Which models do you use?</summary>
-        <p>The right one per task: Claude, OpenAI-compatible models or local open models. You can choose. An AI gateway lets us change models without touching your applications.</p>
+        <p>The right one per task: Claude, OpenAI-compatible models or local open models. You can choose. An AI gateway lets us change models without touching your applications. Bool is Certified in the Claude Partner Network.</p>
       </details>
       <details>
-        <summary>Does our data leave the company?</summary>
-        <p>Not when it must stay. Models can run on your infrastructure, and agents reach your data only through registered tools.</p>
-      </details>
-      <details>
-        <summary>Who owns the code?</summary>
-        <p>You do, on acceptance.</p>
-      </details>
-      <details>
-        <summary>What happens after go-live?</summary>
-        <p>We keep it running, in hours packages or with a dedicated squad.</p>
-      </details>
-      <details>
-        <summary>Do you work with OutSystems and Mendix?</summary>
-        <p>Yes. Our agents work through MCP inside the low-code platforms you already run. See our <a href="../outsystems/index.html">OutSystems</a> and <a href="../mendix/index.html">Mendix</a> practices.</p>
+        <summary>Who owns the code, and what happens after go-live?</summary>
+        <p>You do, on acceptance. After go-live we keep it running, in hours packages or with a dedicated squad.</p>
       </details>
       <details>
         <summary>Which sectors have you worked in?</summary>
         <p>We have AI work delivered or in delivery in retail, customer experience, education, accounting, public sector, insurance, construction, postal and logistics.</p>
-      </details>
-      <details>
-        <summary>Do you work in our time zone?</summary>
-        <p>Yes. Nearshore from Portugal: your time zone, English by default, and teams that start small and grow with you. Offices in Lisboa, Porto, Açores and Castelo Branco.</p>
-      </details>
-      <details>
-        <summary>When will we hear back?</summary>
-        <p>Within one working day of your message.</p>
       </details>
     </div>
   </div>
