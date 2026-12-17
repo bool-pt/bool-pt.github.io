@@ -26,8 +26,86 @@
 <meta property="og:locale" content="en">
 <meta property="og:site_name" content="Bool">
 <meta name="twitter:card" content="summary_large_image">
+<!-- Structured data. The FAQPage questions and answers must match the visible FAQ section word for word.
+     Organization data matches the block on the homepage. -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Service","name":"Mendix development and consulting","serviceType":"Mendix Partner services","description":"Mendix Official Partner. AI-Augmented Development on Mendix: certified teams, expert services, training and enterprise delivery from Portugal.","url":"https://bool.pt/mendix/","areaServed":"Europe","provider":{"@type":"Organization","@id":"https://bool.pt/#organization","name":"Bool","url":"https://bool.pt"}}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bool.pt/#organization",
+      "name": "Bool",
+      "url": "https://bool.pt",
+      "logo": "https://bool.pt/apple-touch-icon.png",
+      "foundingDate": "2013",
+      "parentOrganization": { "@type": "Organization", "name": "Code for All_", "url": "https://codeforall.com/" },
+      "address": { "@type": "PostalAddress", "streetAddress": "R. do Centro Cultural 27A", "postalCode": "1700-106", "addressLocality": "Lisboa", "addressCountry": "PT" },
+      "contactPoint": { "@type": "ContactPoint", "email": "info@bool.pt", "contactType": "customer service" },
+      "sameAs": [
+        "https://www.linkedin.com/company/bool",
+        "https://github.com/bool-pt",
+        "https://x.com/wearebool",
+        "https://instagram.com/wearebool",
+        "https://www.facebook.com/BoolPT/",
+        "https://youtube.com/@bool-pt"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bool.pt/mendix/#webpage",
+      "url": "https://bool.pt/mendix/",
+      "name": "Mendix | AI-Augmented Development on Mendix | Bool",
+      "isPartOf": { "@id": "https://bool.pt/#website" },
+      "about": { "@id": "https://bool.pt/mendix/#service" },
+      "breadcrumb": { "@id": "https://bool.pt/mendix/#breadcrumb" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bool.pt/mendix/#service",
+      "name": "Mendix development and consulting",
+      "serviceType": "Mendix Partner services",
+      "provider": { "@id": "https://bool.pt/#organization" },
+      "areaServed": ["Portugal", "Europe"],
+      "url": "https://bool.pt/mendix/",
+      "description": "Mendix Official Partner. AI-Augmented Development on Mendix: certified teams, expert services, training and enterprise delivery from Portugal."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://bool.pt/mendix/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bool.pt/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://bool.pt/services/" },
+        { "@type": "ListItem", "position": 3, "name": "Mendix", "item": "https://bool.pt/mendix/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bool.pt/mendix/#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is Bool an official Mendix partner in Portugal?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Bool is a Mendix Official Partner and a certified Mendix training partner, with teams in Lisbon, Porto, the Azores and Castelo Branco. We deliver Mendix projects from Portugal for clients across Europe and beyond." } },
+        { "@type": "Question", "name": "What Mendix expertise does the Bool team have?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Two of the 51 official Mendix MVPs worldwide are part of our team. We also have 4 Mendix Expert Certified and 20+ Advanced Certified developers, supported by an internal centre of excellence on every project." } },
+        { "@type": "Question", "name": "Can Bool deliver Mendix programmes for international enterprises?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. We are the delivery partner on a complex Mendix programme for a global industrial technology group, now expanding to other divisions, and we support an international retail group across several countries. Teams work from Portugal, in the same working hours as most of Europe." } },
+        { "@type": "Question", "name": "Can Bool help us move to Mendix from another platform?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. We supported an international retail group in its transition to Mendix and delivered its first applications on the platform. We also run a \"Migrating to Mendix\" training track for teams coming from other platforms, covering migration strategy and Mendix best practices." } },
+        { "@type": "Question", "name": "Does Bool offer Mendix training?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Bool has been a certified Mendix training partner for over four years. We run 14-week reskilling bootcamps for new developers and a 6-week corporate training programme for junior and senior developers and architects, including advanced integrations, front end and security." } },
+        { "@type": "Question", "name": "How does Bool use AI on Mendix?",
+          "acceptedAnswer": { "@type": "Answer", "text": "We help teams adopt Mendix Maia inside Studio Pro with the right practices from day one, prepare application landscapes for the agentic AI capabilities in Mendix 11, and define governance for how AI is used on the platform." } },
+        { "@type": "Question", "name": "Can Bool help us choose between Mendix and OutSystems?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Bool is a Mendix Official Partner and an OutSystems Gold Partner since 2019, with certified teams on both platforms. We can compare them against your architecture, integrations and team, and then deliver on the one that fits. See our OutSystems practice." } },
+        { "@type": "Question", "name": "Which engagement models does Bool offer for Mendix?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Time \u0026 Materials, Fixed Price Project, Support \u0026 Maintenance and Team Augmentation. Several clients started with one team and grew into a dedicated nearshore centre of excellence in Portugal." } },
+        { "@type": "Question", "name": "Which systems does Bool integrate Mendix with?",
+          "acceptedAnswer": { "@type": "Answer", "text": "We integrate Mendix applications with the enterprise systems our clients already run, using REST and SOAP APIs, database integrations and third-party services, so new apps work with the data and processes the business depends on." } }
+      ]
+    }
+  ]
+}
 </script>
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/app.css">
@@ -400,6 +478,10 @@ details.scope[open] summary::after{transform:rotate(45deg)}
 .hero-back:hover{color:#fff}
 /* Stats band: numbers aligned at the top, so a two-line label ("Certifications across platforms") does not lift its number */
 .stat{justify-content:flex-start}
+/* FAQ (same component as the OutSystems page): one open/close row per question */
+.faq{max-width:880px}
+.faq details.scope p{margin:0 0 20px;color:var(--ink-2);font-size:var(--fs-text);line-height:1.6}
+.faq details.scope p a{color:var(--red);font-weight:600}
 </style>
 <script src="../assets/app.js" defer></script>
 </head>
@@ -860,11 +942,68 @@ details.scope[open] summary::after{transform:rotate(45deg)}
   </div>
 </section>
 
-<!-- ================= 08 CONTACT ================= -->
+<!-- ================= 08 FAQ ================= -->
+<!-- The questions and answers below must stay identical to the FAQPage block in the JSON-LD in <head> -->
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="chapter"><b>08</b><i></i>FAQ</div>
+        <h2 id="faq-title"><em class="mx">Mendix</em> partner FAQ.</h2>
+      </div>
+      <p>Short answers to the questions companies ask us most often when choosing a Mendix partner.</p>
+    </div>
+    <div class="faq reveal">
+      <details class="scope">
+        <summary>Is Bool an official Mendix partner in Portugal?</summary>
+        <p>Yes. Bool is a Mendix Official Partner and a certified Mendix training partner, with teams in Lisbon, Porto, the Azores and Castelo Branco. We deliver Mendix projects from Portugal for clients across Europe and beyond.</p>
+      </details>
+      <details class="scope">
+        <summary>What Mendix expertise does the Bool team have?</summary>
+        <p>Two of the 51 official Mendix MVPs worldwide are part of our team. We also have 4 Mendix Expert Certified and 20+ Advanced Certified developers, supported by an internal centre of excellence on every project.</p>
+      </details>
+      <!-- TODO CONFIRMAR: "across several countries" para o grupo de retalho internacional (a pagina so diz "international retail group") -->
+      <details class="scope">
+        <summary>Can Bool deliver Mendix programmes for international enterprises?</summary>
+        <p>Yes. We are the delivery partner on a complex Mendix programme for a global industrial technology group, now expanding to other divisions, and we support an international retail group across several countries. Teams work from Portugal, in the same working hours as most of Europe.</p>
+      </details>
+      <details class="scope">
+        <summary>Can Bool help us move to Mendix from another platform?</summary>
+        <p>Yes. We supported an international retail group in its transition to Mendix and delivered its first applications on the platform. We also run a "Migrating to Mendix" training track for teams coming from other platforms, covering migration strategy and Mendix best practices.</p>
+      </details>
+      <details class="scope">
+        <summary>Does Bool offer Mendix training?</summary>
+        <p>Yes. Bool has been a certified Mendix training partner for over four years. We run 14-week reskilling bootcamps for new developers and a 6-week corporate training programme for junior and senior developers and architects, including advanced integrations, front end and security.</p>
+      </details>
+      <details class="scope">
+        <summary>How does Bool use AI on Mendix?</summary>
+        <p>We help teams adopt Mendix Maia inside Studio Pro with the right practices from day one, prepare application landscapes for the agentic AI capabilities in Mendix 11, and define governance for how AI is used on the platform.</p>
+      </details>
+      <details class="scope">
+        <summary>Can Bool help us choose between Mendix and OutSystems?</summary>
+        <p>Yes. Bool is a Mendix Official Partner and an OutSystems Gold Partner since 2019, with certified teams on both platforms. We can compare them against your architecture, integrations and team, and then deliver on the one that fits. See <a href="../outsystems/index.html">our OutSystems practice</a>.</p>
+      </details>
+      <!-- TODO CONFIRMAR: "Several clients" (a pagina descreve um caso: um retalhista que passou de uma equipa a um centro de excelencia nearshore) -->
+      <details class="scope">
+        <summary>Which engagement models does Bool offer for Mendix?</summary>
+        <p>Time &amp; Materials, Fixed Price Project, Support &amp; Maintenance and Team Augmentation. Several clients started with one team and grew into a dedicated nearshore centre of excellence in Portugal.</p>
+      </details>
+      <!-- TODO CONFIRMAR (Delivery): se confirmarem SAP, Salesforce, SharePoint e AWS, usar: "We integrate Mendix applications with enterprise
+           systems such as SAP, Salesforce, SharePoint and AWS, using REST and SOAP APIs, database integrations and third-party services."
+           Atualizar tambem o texto no JSON-LD. Ate la, versao sem nomes de sistemas. -->
+      <details class="scope">
+        <summary>Which systems does Bool integrate Mendix with?</summary>
+        <p>We integrate Mendix applications with the enterprise systems our clients already run, using REST and SOAP APIs, database integrations and third-party services, so new apps work with the data and processes the business depends on.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 09 CONTACT ================= -->
 <section class="section contact" id="contact" aria-labelledby="contact-title">
   <div class="wrap contact-grid">
     <div class="reveal">
-      <div class="chapter"><b>08</b><i></i>Contact</div>
+      <div class="chapter"><b>09</b><i></i>Contact</div>
       <h2 id="contact-title">Get in touch</h2>
       <p class="intro">Whether you have a Mendix project in mind or just want to explore the possibilities, we're here. We are always online and ready to connect with you!</p>
       <div class="find">
