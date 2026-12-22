@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      (function () {
+        var theme = localStorage.getItem("theme");
+        if (theme === "dark") {
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+    <link rel="icon" type="image/png" href="../../favicon.png" />
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
+    <link rel="preconnect" href="https://challenges.cloudflare.com" crossorigin="" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline' https://challenges.cloudflare.com https://*.googletagmanager.com https://snap.licdn.com; style-src 'self' 'unsafe-inline'; frame-src 'self' https://challenges.cloudflare.com; worker-src 'self' blob:; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://px.ads.linkedin.com https://px4.ads.linkedin.com https://www.linkedin.com; connect-src 'self' https://challenges.cloudflare.com https://upci9flznj.execute-api.eu-west-3.amazonaws.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://px.ads.linkedin.com https://px4.ads.linkedin.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=()" />
+    <title>Operational analytics in a single hub | Bool</title>
+    <meta name="description" content="Unified data visibility with all workflow data consolidated in one place. Improved decision-making with real-time insights." />
+    <link rel="canonical" href="https://bool.pt/portfolio/operational-analytics-hub/" />
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://bool.pt/portfolio/operational-analytics-hub/" />
+    <meta property="og:title" content="Operational analytics in a single hub | Bool" />
+    <meta property="og:description" content="Unified data visibility with all workflow data consolidated in one place. Improved decision-making with real-time insights." />
+    <meta property="og:image" content="https://bool.pt/assets/img/case-study-data-analytics.jpg" />
+    <meta property="og:image:width" content="2000" />
+    <meta property="og:image:height" content="888" />
+    <meta property="og:locale" content="en" />
+    <meta property="og:site_name" content="Bool" />
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@wearebool" />
+    <meta name="twitter:title" content="Operational analytics in a single hub | Bool" />
+    <meta name="twitter:description" content="Unified data visibility with all workflow data consolidated in one place. Improved decision-making with real-time insights." />
+    <meta name="twitter:image" content="https://bool.pt/assets/img/case-study-data-analytics.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://bool.pt/#organization",
+        "name": "Bool",
+        "url": "https://bool.pt",
+        "logo": "https://bool.pt/apple-touch-icon.png",
+        "description": "Bool is a software consultancy founded in 2013, specialised in AI-Augmented Development, AI engineering, OutSystems and Mendix. Part of the Code for All_ Group.",
+        "foundingDate": "2013",
+        "numberOfEmployees": { "@type": "QuantitativeValue", "minValue": 150 },
+        "address": { "@type": "PostalAddress", "streetAddress": "R. do Centro Cultural 27A", "postalCode": "1700-106", "addressLocality": "Lisboa", "addressCountry": "PT" },
+        "parentOrganization": { "@type": "Organization", "name": "Code for All_" },
+        "sameAs": [
+          "https://www.linkedin.com/company/bool",
+          "https://github.com/bool-pt",
+          "https://x.com/wearebool",
+          "https://instagram.com/wearebool",
+          "https://www.facebook.com/BoolPT/",
+          "https://youtube.com/@bool-pt"
+        ],
+        "contactPoint": { "@type": "ContactPoint", "email": "info@bool.pt", "contactType": "customer service" }
+      }
+    </script>
+    <script type="application/ld+json">
+      { "@context": "https://schema.org", "@type": "WebSite", "name": "Bool", "url": "https://bool.pt" }
+    </script>
+    <link rel="stylesheet" href="../../assets/site.css" />
+    <link rel="stylesheet" href="../../assets/app.css" />
+    <script src="../../assets/app.js" defer=""></script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-nav">Skip to content</a>
+    <header class="site-header" data-c-header-actions="">
+      <nav aria-label="Main navigation" data-c-header-actions="">
+        <a href="../../index.html" class="site-logo" aria-label="Bool home" data-c-header-actions="">
+          <img
+            src="../../assets/img/bool-logo-142.svg"
+            alt="Bool"
+            loading="lazy"
+            decoding="async"
+            width="50"
+            height="50"
+            data-c-header-actions=""
+          />
+        </a>
+        <ul class="nav-links" role="list" data-c-header-actions="">
+          <li data-c-header-actions=""><a href="../../index.html" class="nav-link" data-c-header-actions=""> Home </a></li>
+          <li class="nav-item--has-sub" data-c-header-actions="">
+            <a href="../../about/index.html" class="nav-link" data-c-header-actions=""> About </a>
+            <button type="button" class="nav-sub-toggle" aria-expanded="false" aria-label="About sections"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+            <ul class="nav-submenu" role="list">
+                <li><a href="../../about/index.html#aboutHero">Who we are</a></li>
+                <li><a href="../../about/index.html#teamGrid">Leadership</a></li>
+                <li><a href="../../about/index.html#officeLocations">Offices</a></li>
+            </ul>
+          </li>
+          <li class="nav-item--has-sub" data-c-header-actions="">
+            <a href="../../services/index.html" class="nav-link" data-c-header-actions=""> Services </a>
+            <button type="button" class="nav-sub-toggle" aria-expanded="false" aria-label="Services sections"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+            <ul class="nav-submenu" role="list">
+                <li><a href="../../services/index.html#serviceHighlights">What we deliver</a></li>
+                <li><a href="../../services/index.html#techPlatforms">Technologies</a></li>
+                <li class="nav-submenu__child"><a href="../../outsystems/index.html">OutSystems</a></li>
+                <li class="nav-submenu__child"><a href="../../mendix/index.html">Mendix</a></li>
+                <li class="nav-submenu__child"><a href="../../services/index.html#techStack-microsoft-power-platform">Power Platform</a></li>
+                <li class="nav-submenu__child"><a href="../../ai-engineering/index.html">AI Engineering</a></li>
+                <li><a href="../../services/index.html#howWeWork">How we work</a></li>
+            </ul>
+          </li>
+          <li class="nav-item--has-sub" data-c-header-actions="">
+            <a href="../../people/index.html" class="nav-link" data-c-header-actions=""> People </a>
+            <button type="button" class="nav-sub-toggle" aria-expanded="false" aria-label="People sections"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+            <ul class="nav-submenu" role="list">
+                <li><a href="../../people/index.html#coreValues">Our values</a></li>
+                <li><a href="../../people/index.html#beyondWork">Beyond the Sprint</a></li>
+                <li><a href="../../people/index.html#careersCta">Careers</a></li>
+            </ul>
+          </li>
+          <li class="nav-item--has-sub" data-c-header-actions="">
+            <a href="../../portfolio/index.html" class="nav-link" data-c-header-actions=""> Portfolio </a>
+            <button type="button" class="nav-sub-toggle" aria-expanded="false" aria-label="Portfolio sections"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+            <ul class="nav-submenu" role="list">
+                <li><a href="../../portfolio/index.html#caseStudies">Case studies</a></li>
+                <li><a href="../../portfolio/index.html#certifications">Certifications</a></li>
+                <li><a href="../../portfolio/index.html#clientLogos">Clients</a></li>
+            </ul>
+          </li>
+          <li class="nav-item--has-sub" data-c-header-actions="">
+            <a href="../../blog/index.html" class="nav-link" data-c-header-actions=""> Insights </a>
+            <button type="button" class="nav-sub-toggle" aria-expanded="false" aria-label="Insights sections"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+            <ul class="nav-submenu" role="list">
+                <li><a href="../../blog/index.html#newsletterBar">Newsletter</a></li>
+                <li><a href="../../blog/index.html#knowledgeCenter">Articles</a></li>
+                <li><a href="../../blog/index.html#newsUpdates">News &amp; Updates</a></li>
+            </ul>
+          </li>
+          <li data-c-header-actions="">
+            <a href="../../contacts/index.html" class="nav-link" data-c-header-actions=""> Contacts </a>
+          </li>
+        </ul>
+        <div class="header-actions" data-c-header-actions="">
+          <a href="../../contacts/index.html" class="header-cta" data-c-header-actions="">Talk to an Expert</a>
+          <!-- LanguageSelect hidden until multi-locale rollout
+      <LanguageSelect
+        client:load
+        currentLocale={languageSelectLabels.currentLocale}
+        defaultLocale={languageSelectLabels.defaultLocale}
+        locales={languageSelectLabels.locales}
+        ariaLabel={languageSelectLabels.ariaLabel}
+      /> -->
+          <div data-island="MobileNav">
+            <div>
+              <button
+                aria-label="Open menu"
+                aria-expanded="false"
+                aria-controls="mobile-nav"
+                class="hover:bg-muted focus-visible:ring-ring rounded-md p-2 text-white focus-visible:ring-2 focus-visible:outline-none"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-menu h-6 w-6"
+                  aria-hidden="true"
+                >
+                  <path d="M4 5h16"></path>
+                  <path d="M4 12h16"></path>
+                  <path d="M4 19h16"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main id="main-content">
+      <article class="case-page" aria-labelledby="case-title">
+        <div class="case-page__inner">
+          <span class="case-modal__category">MANUFACTURING · MENDIX</span>
+          <h1 id="case-title" class="case-modal__title">Operational analytics in a single hub</h1>
+          <p class="case-modal__benefits">
+            Unified data visibility with all workflow data consolidated in one place. Improved decision-making with real-time insights. Higher efficiency by identifying bottlenecks and improvement opportunities. Future-ready scalable platform for new datasets and tools.
+          </p>
+          <div class="case-modal__image-wrap">
+            <img
+              src="../../assets/img/case-study-data-analytics.jpg"
+              alt="Engineer with a tablet monitoring robotic arms on a factory floor"
+              class="case-modal__image"
+              decoding="async"
+              width="2000"
+              height="888"
+            />
+          </div>
+          <div class="case-modal__columns">
+            <div>
+              <h2 class="case-modal__column-label">The Challenge</h2>
+              <p class="case-modal__column-text">
+                Critical operational data was scattered across multiple databases, making it difficult to analyze workflows, identify inefficiencies, and drive continuous improvement. Teams lacked a unified view to support fast, data-driven decisions.
+              </p>
+            </div>
+            <div>
+              <h2 class="case-modal__column-label">The Solution</h2>
+              <p class="case-modal__column-text">
+                LiveMast is a centralized analytics platform that consolidates dispersed data into a single hub. It calculates and analyzes key operational indicators, providing clarity on performance and enabling teams to optimize workflows across the organization.
+              </p>
+            </div>
+          </div>
+          <div class="case-modal__tech-row">
+            <h2 class="case-modal__tech-label">Technology Stack</h2>
+            <div class="case-modal__tech-pills">
+              <span class="case-modal__pill">Data Analytics</span>
+              <span class="case-modal__pill">Workflow Optimization</span>
+              <span class="case-modal__pill">Multi-Database Integration</span>
+            </div>
+          </div>
+          <div class="case-modal__footer-row">
+            <a href="../index.html#caseStudies" class="case-modal__back-link">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M19 12H5"></path>
+                <path d="m12 19-7-7 7-7"></path></svg
+              >Back to Cases
+            </a>
+            <a href="../../contacts/index.html" class="case-modal__cta-button">Talk to an Expert</a>
+          </div>
+        </div>
+      </article>
+    </main>
+    <footer class="site-footer" data-c-footer-inner="">
+      <div class="footer-inner" data-c-footer-inner="">
+        <!-- Brand + tagline + social -->
+        <div class="footer-brand" data-c-footer-inner="">
+          <p class="footer-tagline" data-c-footer-inner="">
+            <a
+              href="https://codeforall.com/group"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-tagline-link"
+              data-c-footer-inner=""
+            >
+              Part of the Code for All_ Group. AI-Augmented Development, from Portugal to the world.
+            </a>
+          </p>
+          <div class="footer-social" aria-label="Social media links" data-c-footer-inner="">
+            <a
+              href="https://www.facebook.com/BoolPT/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Bool on Facebook"
+              class="social-icon"
+              data-c-footer-inner=""
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg> </a
+            ><a
+              href="https://instagram.com/wearebool"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Bool on Instagram"
+              class="social-icon"
+              data-c-footer-inner=""
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3"
+                ></path>
+              </svg> </a
+            ><a
+              href="https://www.linkedin.com/company/bool"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Bool on LinkedIn"
+              class="social-icon"
+              data-c-footer-inner=""
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <path d="M2 9h4v12H2z"></path>
+                <path d="M4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"></path>
+              </svg> </a
+            ><a
+              href="https://x.com/wearebool"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Bool on X"
+              class="social-icon"
+              data-c-footer-inner=""
+            >
+              <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
+                <path
+                  d="M25.1349 25.3708L17.7196 14.5536L24.5377 6.60806L22.9294 6.59868L17.0005 13.5008L12.2563 6.58827L6.79828 6.5966L13.9595 17.0446L6.81495 25.3694L8.42156 25.3805L14.6789 18.096L19.6918 25.3978L25.1353 25.3704L25.1349 25.3708Z"
+                  fill="currentColor"
+                  stroke="none"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+                <path
+                  d="M22.9251 24.2123L20.4497 24.2296L9.00586 7.82702L11.4851 7.81348L22.9251 24.2123Z"
+                  fill="var(--color-background)"
+                  stroke="none"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg> </a
+            ><a
+              href="https://youtube.com/@bool-pt"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Bool on YouTube"
+              class="social-icon"
+              data-c-footer-inner=""
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"
+                  fill="currentColor"
+                  stroke="none"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+                <path
+                  d="M9.75 15.02L15.5 12l-5.75-3.02v6.04z"
+                  fill="var(--color-on-dark)"
+                  stroke="none"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></path>
+              </svg>
+            </a>
+          </div>
+          <!-- Certifications: ISO 9001 (AENOR, ER-0410/2026) and the Code for All_ Group's B Corp certification -->
+          <div class="footer-certs" data-c-footer-inner="">
+            <a href="https://drive.google.com/file/d/1Dcow8sN_ozOdbyMZ9pQixEbkTRfIH_iG/view" target="_blank" rel="noopener" class="footer-cert-link" data-c-footer-inner=""><img src="../../assets/img/aenor-iso-9001.png" alt="AENOR Quality Management, ISO 9001 certified, certificate ER-0410/2026" width="459" height="387" loading="lazy" decoding="async" class="footer-cert" data-c-footer-inner="" /></a>
+            <a href="https://drive.google.com/file/d/1vC9eFsOKubGwZGi8nmthNIH2-7Zn6imG/view" target="_blank" rel="noopener" class="footer-cert-link" data-c-footer-inner=""><img src="../../assets/img/b-corp-certified.png" alt="Certified B Corporation" width="268" height="414" loading="lazy" decoding="async" class="footer-cert" data-c-footer-inner="" /></a>
+            <p class="footer-certs-text" data-c-footer-inner="">ISO 9001 certified.<br />Part of a B Corp&trade; group.</p>
+          </div>
+        </div>
+        <!-- Quick Links -->
+        <div class="footer-col" data-c-footer-inner="">
+          <h3 class="footer-heading" data-c-footer-inner="">Quick Links</h3>
+          <ul role="list" class="footer-link-list" data-c-footer-inner="">
+            <li data-c-footer-inner="">
+              <a href="../../services/index.html" class="footer-link" data-c-footer-inner=""> Services </a>
+            </li>
+            <li data-c-footer-inner="">
+              <a href="../../about/index.html" class="footer-link" data-c-footer-inner=""> About us </a>
+            </li>
+            <li data-c-footer-inner="">
+              <a href="../../people/index.html#careersCta" class="footer-link" data-c-footer-inner=""> Careers </a>
+            </li>
+            <li data-c-footer-inner="">
+              <a href="../../contacts/index.html" class="footer-link" data-c-footer-inner=""> Contact us </a>
+            </li>
+            <li data-c-footer-inner="">
+              <a href="../../blog/index.html" class="footer-link" data-c-footer-inner=""> Insights </a>
+            </li>
+            <li data-c-footer-inner="">
+              <a href="../../portfolio/index.html" class="footer-link" data-c-footer-inner=""> Case Studies </a>
+            </li>
+          </ul>
+        </div>
+        <!-- Legal Links -->
+        <div class="footer-col" data-c-footer-inner="">
+          <h3 class="footer-heading" data-c-footer-inner="">Legal Links</h3>
+          <ul role="list" class="footer-link-list" data-c-footer-inner="">
+            <li data-c-footer-inner="">
+              <a href="../../privacy/index.html" class="footer-link" data-c-footer-inner=""> Privacy Policy </a>
+            </li>
+            <li data-c-footer-inner="">
+              <a href="../../terms/index.html" class="footer-link" data-c-footer-inner=""> Terms of Service </a>
+            </li>
+            <li data-c-footer-inner="">
+              <a href="https://whistleblowersoftware.com/secure/codeforall" class="footer-link" data-c-footer-inner="">
+                Whistleblower
+              </a>
+            </li>
+            <li data-c-footer-inner="">
+              <a href="../../cookies/index.html" class="footer-link" data-c-footer-inner=""> Cookie Policy </a>
+            </li>
+            <li data-c-footer-inner="">
+              <div data-island="CookiePreferencesButton">
+                <button class="cookie-banner__preferences-button">Cookie preferences</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <!-- Contact info -->
+        <div class="footer-col" data-c-footer-inner="">
+          <h3 class="footer-heading" data-c-footer-inner="">To find us</h3>
+          <address class="footer-address" data-c-footer-inner="">
+            <p data-c-footer-inner="">Office Lisboa, R. do Centro Cultural 27A, 1700-106 Lisboa</p>
+            <a
+              href="#"
+              class="obfuscated-link footer-link"
+              data-contact="bWFpbHRvOmluZm9AYm9vbC5wdA=="
+              data-label="aW5mb0Bib29sLnB0"
+            ></a>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom" data-c-footer-inner="">
+        <div class="footer-bottom-inner" data-c-footer-inner="">
+          <p class="copyright-line" data-c-footer-inner="">
+            <span class="copyright-icon" data-c-footer-inner="">©</span>Copyright 2026 Bool
+          </p>
+          <a
+            class="footer-signature-link"
+            href="../../docs/lisboa2030-cofinanciamento.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Lisboa 2030 co-funding operation fact sheets (PDF, opens in a new tab)"
+            data-c-footer-inner=""
+          >
+            <img
+              src="../../assets/img/lisboa2030-cofinanciamento.svg"
+              alt="Lisboa 2030, Portugal 2030 e Cofinanciado pela União Europeia"
+              loading="lazy"
+              decoding="async"
+              width="2574"
+              height="597"
+              class="footer-signature"
+              data-c-footer-inner=""
+            />
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

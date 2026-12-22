@@ -1055,12 +1055,40 @@
     });
   }
 
+  // Groups marked data-pills-from-items show one pill per value that the cards really have:
+  // pills without cards are removed and missing ones are added at the end. The first pill (ALL) stays.
+  function syncPills(group, gi, items) {
+    var values = [];
+    items.forEach(function (item) {
+      (item.getAttribute('data-f' + gi) || '').split('|').forEach(function (v) {
+        if (v && values.indexOf(v) === -1) values.push(v);
+      });
+    });
+    var pills = Array.prototype.slice.call(group.querySelectorAll('[data-index]'));
+    var all = pills.shift();
+    pills = pills.filter(function (pill) {
+      var i = values.indexOf(pill.getAttribute('data-value'));
+      if (i === -1) { pill.remove(); return false; }
+      values.splice(i, 1);
+      return true;
+    });
+    values.forEach(function (v) {
+      var pill = all.cloneNode(true);
+      pill.setAttribute('data-value', v);
+      pill.textContent = v;
+      group.appendChild(pill);
+      pills.push(pill);
+    });
+    pills.forEach(function (pill, i) { pill.setAttribute('data-index', String(i + 1)); });
+  }
+
   function initFilterGrids() {
     document.querySelectorAll('[data-filter-grid]').forEach(function (root) {
       var groups = Array.prototype.slice.call(root.querySelectorAll('[data-filter-group]'));
       var items = Array.prototype.slice.call(root.querySelectorAll('[data-filter-item]'));
       var empty = root.querySelector('.filter-grid__empty-state');
       if (!groups.length || !items.length) return;
+      groups.forEach(function (g, gi) { if (g.hasAttribute('data-pills-from-items')) syncPills(g, gi, items); });
       var active = groups.map(function (g) { return g.hasAttribute('data-toggle') ? -1 : 0; });
 
       function matches(item, gi) {

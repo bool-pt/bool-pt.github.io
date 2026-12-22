@@ -11,6 +11,9 @@
  *   - any page has an empty heading
  *   - any page has an <img> without alt, or with alt="" and no
  *     aria-hidden="true" on the image itself
+ *   - a case study card in portfolio/index.html and its page in
+ *     portfolio/<slug>/ have a different summary, category or image, or one
+ *     of the two is missing
  *
  * .githooks/pre-push runs it before every push to master.
  */
@@ -117,10 +120,36 @@ const checkEveryPage = (rel) => {
   }
 };
 
+// Each case summary is written twice: on the Portfolio card and on the case page.
+const checkCases = (pages) => {
+  const list = 'portfolio/index.html';
+  if (!fs.existsSync(path.join(ROOT, list))) return;
+  const text = (html, pattern) => decode(((html.match(pattern) || [])[1] || '').replace(/\s+/g, ' '));
+  const image = (html, cls) =>
+    path.posix.basename((tags(html, 'img').find((a) => (a.class || '').split(' ').includes(cls)) || {}).src || '');
+  const linked = new Set();
+  for (const card of readHtml(list).split(/<div\s+class="flip-card__flip-card"/).slice(1)) {
+    const slug = (card.match(/<a href="([a-z0-9-]+)\/index\.html" class="flip-card__back-cta"/) || [])[1];
+    const rel = `portfolio/${slug}/index.html`;
+    if (!slug || !pages.includes(rel)) { fail(list, `a case card has no page (${slug || 'no link'})`); continue; }
+    linked.add(rel);
+    const html = readHtml(rel);
+    const same = (what, a, b) => { if (!a || a !== b) fail(rel, `${what} is different from the card in ${list}`); };
+    same('summary', text(card, /flip-card__back-benefits">([\s\S]*?)<\/p>/), text(html, /case-modal__benefits">([\s\S]*?)<\/p>/));
+    const category = text(card, /flip-card__back-tag">([\s\S]*?)<\/span>/);
+    same('category', category, text(html, /case-modal__category">([\s\S]*?)<\/span>/));
+    same('filter industry', (card.match(/data-f0="([^"]*)"/) || [])[1], category.split(' · ')[0]);
+    same('image', image(card, 'flip-card__front-image'), image(html, 'case-modal__image'));
+  }
+  for (const rel of pages)
+    if (/^portfolio\/[^/]+\/index\.html$/.test(rel) && !linked.has(rel)) fail(rel, `no card in ${list} links to this case`);
+};
+
 const sitemapPages = checkSitemap();
 const allPages = listPages('.');
 sitemapPages.forEach(checkSitemapPage);
 allPages.forEach(checkEveryPage);
+checkCases(allPages);
 
 if (errors.length) {
   console.error(`Site check failed, ${errors.length} problem(s):\n`);
