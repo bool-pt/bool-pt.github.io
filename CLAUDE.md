@@ -10,6 +10,7 @@ about/index.html        Uma pasta por página, sempre com um index.html
 services/index.html
 people/index.html
 portfolio/index.html
+portfolio/<slug>/       Uma página por caso de estudo
 blog/index.html         A página "Insights"
 events/, careers/, contacts/, cookies/, privacy/, terms/
 404.html                Página de erro do GitHub Pages
@@ -73,6 +74,14 @@ Cada artigo da área Insights é uma página própria em `blog/<slug>/index.html
 A capa de cada artigo é única: não repetir uma imagem já usada noutra página do site.
 
 A secção `newsUpdates` de `blog/index.html` junta notícias da Bool, eventos e comunidade a partir dos posts do LinkedIn: um `<li>` por post, do mais recente para o mais antigo, com `data-f0` igual a `Event`, `Community` ou `Bool News` (é o que os filtros usam). A imagem do post é copiada para `assets/img/news/`; nunca usar o link `media.licdn.com`, que expira.
+
+### Casos de estudo
+
+Cada caso tem uma página própria em `portfolio/<slug>/index.html`, com o texto completo, e um cartão em `portfolio/index.html`. O resumo, a indústria e a imagem aparecem nos dois sítios e têm de ser iguais: o `check-site.js` falha se não forem. Os cartões de `services/index.html` abrem as mesmas páginas.
+
+Para um caso novo: copiar a pasta de um caso, mudar o conteúdo, o `<title>`, a `meta description`, o `canonical` e as Open Graph, acrescentar o cartão e a linha no `sitemap.xml`. A indústria e a tecnologia de cada caso (`data-f0` e `data-f1` do cartão) são decididas pelo marketing: não reclassificar casos nem mudar os filtros sem pedido. Nunca escrever nomes de clientes.
+
+A foto do caso `weekly-production-planning` é também a capa do artigo sobre o mesmo projeto, exceção aprovada à regra das capas únicas.
 
 ### Página de training OutSystems (temporária, marca Code for All_)
 

@@ -356,15 +356,13 @@
   background-color: var(--color-primary-hover);
 }
 
-/* Insight and case-study modals are native <dialog> elements; the original
-   overlay element becomes the dialog backdrop. */
-.insight-modal__dialog::backdrop,
-.case-modal__dialog::backdrop {
+/* Insight modals are native <dialog> elements; the original overlay element
+   becomes the dialog backdrop. */
+.insight-modal__dialog::backdrop {
   background-color: var(--overlay-dark, rgba(0, 0, 0, 0.6));
 }
 
-.insight-modal__dialog:not([open]),
-.case-modal__dialog:not([open]) {
+.insight-modal__dialog:not([open]) {
   display: none;
 }
 
@@ -373,4 +371,40 @@
   width: auto !important;
   height: auto !important;
   overflow: visible !important;
+}
+
+/* Case study pages (portfolio/<slug>/): the look of the former case modal, as a page.
+   The inner elements keep the .case-modal__* classes from site.css. */
+.case-page {
+  background-color: var(--color-surface-dark);
+  color: var(--color-on-dark);
+  padding-block: clamp(8rem, 12vw, 10rem) clamp(3rem, 6vw, 5rem);
+  padding-inline: 1.5rem;
+}
+
+.case-page__inner {
+  max-inline-size: 1216px;
+  margin-inline: auto;
+}
+
+.case-page .case-modal__title {
+  font-size: clamp(1.75rem, 4vw, 3rem);
+}
+
+.case-page .case-modal__image {
+  block-size: clamp(200px, 32vw, 420px);
+}
+
+.case-page :is(.case-modal__column-label, .case-modal__tech-label) {
+  margin-block-start: 0;
+  font-size: 0.875rem;
+}
+
+.case-page .case-modal__back-link {
+  text-decoration: none;
+}
+
+.case-page a:focus-visible {
+  outline: 2px solid var(--color-on-dark);
+  outline-offset: 3px;
 }
