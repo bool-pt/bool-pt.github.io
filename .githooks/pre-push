@@ -1,0 +1,25 @@
+#!/bin/sh
+# GitHub Pages publishes master as it is, so a push to master is the deploy.
+# Checks the exact commit being pushed, not the files open in the editor.
+# Turn it on once per computer: git config core.hooksPath .githooks
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$remote_ref" = "refs/heads/master" ] || continue
+  case "$local_sha" in *[!0]*) ;; *) continue ;; esac
+
+  if ! command -v node >/dev/null 2>&1; then
+    echo "pre-push: Node.js is needed to run scripts/check-site.js. Push stopped." >&2
+    exit 1
+  fi
+
+  tmp=$(mktemp -d) || exit 1
+  git archive -o "$tmp/site.tar" "$local_sha" -- ':(glob)**/*.html' ':(glob)**/sitemap.xml' ':(glob)scripts/**' &&
+    tar -xf "$tmp/site.tar" -C "$tmp" &&
+    (cd "$tmp" && node scripts/check-site.js .)
+  status=$?
+  rm -rf "$tmp"
+  if [ "$status" -ne 0 ]; then
+    echo "pre-push: push to master stopped. Fix the problems above, commit and push again." >&2
+    exit 1
+  fi
+done
+exit 0

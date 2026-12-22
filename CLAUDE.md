@@ -21,6 +21,7 @@ assets/fonts/           Fontes WOFF2 do site
 docs/                   PDFs públicos
 og/bool-share-2400x1260.png Imagem de partilha nas redes sociais (2400x1260, logo da Bool). Ao trocar a imagem, mudar o nome do ficheiro: o LinkedIn guarda em cache a imagem pelo endereço
 favicon.svg, favicon.png, apple-touch-icon.png, robots.txt, sitemap.xml, CNAME
+scripts/check-site.js   Verificação de SEO antes de publicar (corre no hook .githooks/pre-push)
 ```
 
 ## Regras
@@ -55,6 +56,8 @@ Algumas classes CSS usadas pelo JavaScript vêm do stylesheet original e têm no
 ### Imagens
 
 Guardar em `assets/img/`, nome em minúsculas e com hífens, já otimizadas: WebP para fotografias (largura máxima 1600 px, qualidade 80), SVG para logótipos. Todas as imagens levam `width`, `height`, `alt` e `loading="lazy"`, exceto a primeira imagem visível de cada página, que não leva `loading="lazy"`.
+
+O `alt` descreve em inglês o que se vê na imagem, até cerca de 125 caracteres, sem nomes de clientes. A mesma imagem leva o mesmo `alt` em todo o lado. Uma imagem só decorativa leva `alt=""` e `aria-hidden="true"` na própria `<img>`.
 
 ### Novo artigo, nova página
 
@@ -96,6 +99,7 @@ Cada página tem uma `<meta http-equiv="Content-Security-Policy">` que lista os 
 
 1. Abrir o `index.html` da página no browser, a partir do disco. Texto, imagens, layout, menu mobile, carrosséis e modais funcionam assim.
 2. Para os formulários, só depois de publicado.
+3. Antes de publicar: `node scripts/check-site.js`. Falha se o sitemap estiver errado, se uma página do sitemap não tiver title, meta description (máximo 160 caracteres) ou exatamente um H1, se houver headings vazios ou imagens sem `alt`. Para correr sozinho em cada push para o `master`, ativar uma vez por computador: `git config core.hooksPath .githooks`.
 
 ## Publicar
 
