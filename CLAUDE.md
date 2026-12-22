@@ -79,7 +79,7 @@ A secção `newsUpdates` de `blog/index.html` junta notícias da Bool, eventos e
 
 Cada caso tem uma página própria em `portfolio/<slug>/index.html`, com o texto completo, e um cartão em `portfolio/index.html`. O resumo, a indústria e a imagem aparecem nos dois sítios e têm de ser iguais: o `check-site.js` falha se não forem. Os cartões de `services/index.html` abrem as mesmas páginas.
 
-Para um caso novo: copiar a pasta de um caso, mudar o conteúdo, o `<title>`, a `meta description`, o `canonical` e as Open Graph, acrescentar o cartão e a linha no `sitemap.xml`. Os filtros de indústria são calculados pelo `app.js` a partir do `data-f0` dos cartões: só aparecem indústrias com casos. Nunca escrever nomes de clientes.
+Para um caso novo: copiar a pasta de um caso, mudar o conteúdo, o `<title>`, a `meta description`, o `canonical` e as Open Graph, acrescentar o cartão e a linha no `sitemap.xml`. A indústria e a tecnologia de cada caso (`data-f0` e `data-f1` do cartão) são decididas pelo marketing: não reclassificar casos nem mudar os filtros sem pedido. Nunca escrever nomes de clientes.
 
 A foto do caso `weekly-production-planning` é também a capa do artigo sobre o mesmo projeto, exceção aprovada à regra das capas únicas.
 
