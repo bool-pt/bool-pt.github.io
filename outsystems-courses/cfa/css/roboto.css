@@ -1,0 +1,32 @@
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: normal;
+  font-display: swap;
+  src: url("../fonts/kfomcnqeu92fr1me7ksn66agldtyluamqxc89ymc2dpnwuaabwmt.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: normal;
+  font-display: swap;
+  src: url("../fonts/kfomcnqeu92fr1me7ksn66agldtyluamqxc89ymc2dpnwubebwmt.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: normal;
+  font-display: swap;
+  src: url("../fonts/kfomcnqeu92fr1me7ksn66agldtyluamqxc89ymc2dpnwub2bwmt.ttf") format('truetype');
+}
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: normal;
+  font-display: swap;
+  src: url("../fonts/kfomcnqeu92fr1me7ksn66agldtyluamqxc89ymc2dpnwuyjammt.ttf") format('truetype');
+}

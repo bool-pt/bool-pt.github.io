@@ -76,8 +76,6 @@ A secção `newsUpdates` de `blog/index.html` junta notícias da Bool, eventos e
 
 ### Página de training OutSystems (temporária, marca Code for All_)
 
-**Esta página existe só no branch `beta`.** Foi retirada do `master` em 22/12/2026 e não deve ser publicada sem aprovação da Fernanda. Ao juntar o `master` ao `beta`, confirmar que a pasta não é apagada lá.
-
 `outsystems-courses/index.html` é, por agora, uma cópia estática de https://blog.codeforall.com/en/outsystems-courses com a identidade da Code for All_, mais uma faixa no topo a dizer que a Bool faz parte do grupo. O rebrand desta área para a Bool fica para depois. Enquanto isso:
 
 - tudo o que a página usa (CSS, scripts, imagens, fontes) está em `outsystems-courses/cfa/`; não usa `assets/site.css`, `assets/app.css` nem `assets/app.js`, e não tem o cabeçalho nem o rodapé das outras páginas, por isso fica fora da regra das cópias idênticas;
