@@ -3740,10 +3740,10 @@
 @media (min-width: 768px) {
   .hwwGrid[data-c-hwwheading] {
     grid-template-columns: 1fr repeat(2, 384px);
-    grid-template-rows: repeat(2, 384px);
+    grid-template-rows: repeat(2, minmax(384px, auto));
     justify-content: center;
-    align-items: center;
-    block-size: 960px;
+    align-items: stretch;
+    min-block-size: 960px;
     align-content: center;
   }
   .hwwHeading[data-c-hwwheading] {
@@ -3774,7 +3774,7 @@
 @media (min-width: 768px) {
   .hwwCard[data-c-hwwheading] {
     inline-size: 384px;
-    block-size: 384px;
+    min-block-size: 384px;
   }
 }
 .hwwCardHeader[data-c-hwwheading] {
@@ -14518,10 +14518,10 @@ video {
   .hwwGrid[data-c-hwwheading] {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-rows: auto;
-    block-size: auto;
+    min-block-size: 0;
   }
   .hwwHeading[data-c-hwwheading] { grid-column: 1 / -1; grid-row: auto; }
-  .hwwCard[data-c-hwwheading] { inline-size: auto; block-size: auto; }
+  .hwwCard[data-c-hwwheading] { inline-size: auto; min-block-size: 0; }
 }
 /* Contact form fields fill their grid cell and may shrink with it (inputs have a natural minimum width) */
 .contact-form__field { min-inline-size: 0; }
